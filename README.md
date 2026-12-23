@@ -1,16 +1,20 @@
-## Hi there 👋
+# Sup, I'm HarborAndrews
 
-<!--
-**HarborAndrews/HarborAndrews** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist who loves open source
 
-Here are some ideas to get you started:
+**Daily drivers:** Java, Ruby, Lua, JavaScript & Node.js, HTML & CSS, Julia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
+
+- Speaks Catalan & Vietnamese
+
+### About me
+
+- 🌱 Learning Ukrainian and Japanese
+- 💬 Ask me about CSS
+- 🎯 Interested in Python and CLI design
+
+### Beyond code
+
+- Loves plants
+- Always up for a good book recommendation
